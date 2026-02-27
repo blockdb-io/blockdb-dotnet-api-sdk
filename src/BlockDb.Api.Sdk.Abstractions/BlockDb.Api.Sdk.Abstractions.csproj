@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>14</LangVersion>
+    <RootNamespace>BlockDb.Api.Sdk</RootNamespace>
+    <AssemblyName>BlockDb.Api.Sdk.Abstractions</AssemblyName>
+    <Version>0.1.0-alpha</Version>
+    <Authors>BlockDB</Authors>
+    <Description>Abstractions (interfaces, models, exceptions) for the BlockDB .NET SDK.</Description>
+    <PackageTags>blockdb;blockchain;evm;ethereum;defi;sdk;abstractions</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageProjectUrl>https://github.com/blockdb/blockdb-dotnet-sdk</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/blockdb/blockdb-dotnet-sdk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <NoWarn>CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Required for HttpStatusCode in BlockDbApiException -->
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\icon.png" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
